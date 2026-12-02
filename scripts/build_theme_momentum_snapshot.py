@@ -54,11 +54,27 @@ def normalize_symbols(value: str | None, default_symbols: list[str]) -> list[str
     return symbols
 
 
+def parse_generated_at(value: str | None) -> dt.datetime | None:
+    if not value:
+        return None
+    normalized = value.strip()
+    if normalized.endswith("Z"):
+        normalized = normalized[:-1] + "+00:00"
+    parsed = dt.datetime.fromisoformat(normalized)
+    if parsed.tzinfo is None or parsed.utcoffset() is None:
+        raise ValueError("--generated-at must include a timezone")
+    utc_value = parsed.astimezone(dt.UTC)
+    if utc_value > dt.datetime.now(dt.UTC) + dt.timedelta(minutes=5):
+        raise ValueError("--generated-at must not be in the future")
+    return utc_value
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Build a point-in-time cross-sector theme momentum snapshot.")
     parser.add_argument("--prices", help="Optional price CSV with date/as_of,symbol,close columns. If omitted, Yahoo chart data is downloaded.")
     parser.add_argument("--symbols", help="Optional comma-separated symbols. Defaults to all symbols in theme exposure config.")
     parser.add_argument("--as-of", help="Optional inclusive YYYY-MM-DD cutoff for prices")
+    parser.add_argument("--generated-at", help="Optional timezone-aware ISO-8601 UTC timestamp for snapshot generated_at")
     parser.add_argument("--start-date", help="Optional inclusive YYYY-MM-DD lower bound for prices")
     parser.add_argument("--lookback-days", type=int, default=420, help="Calendar-day lookback used when downloading prices")
     parser.add_argument("--strict-downloads", action="store_true", help="Fail when any downloaded symbol is unavailable")
@@ -67,6 +83,7 @@ def main() -> int:
     parser.add_argument("--top-symbols-per-theme", type=int, default=5)
     parser.add_argument("--output", default="data/output/theme_momentum_snapshot.json", help="Output JSON path")
     args = parser.parse_args()
+    generated_at = parse_generated_at(args.generated_at)
 
     themes = load_theme_taxonomy(args.theme_taxonomy)
     exposures = load_symbol_theme_exposure(args.theme_exposures, known_theme_ids=themes)
@@ -94,9 +111,12 @@ def main() -> int:
         rows,
         themes=themes,
         exposures={symbol: exposure for symbol, exposure in exposures.items() if symbol in set(symbols)},
+        generated_at=generated_at,
         as_of=args.as_of,
         top_symbols_per_theme=args.top_symbols_per_theme,
     )
+    if generated_at is not None and generated_at.date() < parse_price_date(snapshot["as_of"]):
+        raise ValueError("--generated-at must not precede snapshot as_of")
     snapshot["source_artifacts"] = source_artifacts
     output_path = write_theme_momentum_snapshot(snapshot, args.output)
     print(
