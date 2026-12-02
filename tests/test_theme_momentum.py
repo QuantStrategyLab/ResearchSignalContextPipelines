@@ -131,3 +131,22 @@ def test_theme_momentum_validator_reads_v1_and_v2_metadata() -> None:
     for key in ("expires_at", "model_version", "scoring_version"):
         legacy.pop(key)
     validate_theme_momentum_snapshot(legacy)
+
+
+def test_parse_generated_at_normalizes_utc_and_rejects_naive_or_future() -> None:
+    import importlib.util
+    from pathlib import Path
+    import pytest
+
+    script_path = Path(__file__).resolve().parents[1] / "scripts" / "build_theme_momentum_snapshot.py"
+    spec = importlib.util.spec_from_file_location("build_theme_momentum_snapshot", script_path)
+    assert spec is not None and spec.loader is not None
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+
+    assert module.parse_generated_at(None) is None
+    assert module.parse_generated_at("2026-05-31T08:00:00+08:00") == dt.datetime(2026, 5, 31, 0, 0, tzinfo=dt.timezone.utc)
+    with pytest.raises(ValueError, match="timezone"):
+        module.parse_generated_at("2026-05-31T00:00:00")
+    with pytest.raises(ValueError, match="future"):
+        module.parse_generated_at("2099-01-01T00:00:00Z")
