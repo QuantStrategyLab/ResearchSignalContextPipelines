@@ -1,6 +1,6 @@
 {
   "artifact_type": "medium_horizon_theme_context",
-  "as_of": "2026-10-02",
+  "as_of": "2026-11-27",
   "data_quality": {
     "coverage": {
       "configured_symbol_count": 53,
@@ -12,8 +12,8 @@
     "missing_price_symbols": [],
     "unranked_themes": []
   },
-  "expires_at": "2026-12-25",
-  "generated_at": "2026-10-03T15:14:55.748038Z",
+  "expires_at": "2027-02-19",
+  "generated_at": "2026-11-28T19:08:39.635068Z",
   "horizon": "medium",
   "horizon_window": "2-12 weeks",
   "horizon_window_label": "2-12\u5468",
@@ -60,29 +60,29 @@
     "ranked_theme_count": 15,
     "top_theme_ids": [
       "hbm_memory",
+      "cybersecurity",
+      "energy_security",
       "foundry_semicap",
-      "ai_server_infrastructure",
-      "ai_compute",
-      "cybersecurity"
+      "healthcare_policy"
     ]
   },
   "taxonomy_version": "2026-05-31-core-themes-v1",
   "theme_ranks": [
     {
-      "breadth_3m": 1.0,
+      "breadth_3m": 0.0,
       "component_count": 2,
       "horizon": "6-24 months",
-      "momentum_score": 1.901133,
+      "momentum_score": 0.737603,
       "priced_symbol_count": 2,
       "rank": 1,
       "returns": {
-        "12_1m": 4.078559,
-        "3m": 0.052453,
-        "6_1m": 0.928376
+        "12_1m": 2.097121,
+        "3m": -0.257537,
+        "6_1m": 0.529118
       },
       "risk": {
-        "drawdown_126d": -0.107236,
-        "realized_vol_63d": 0.610175
+        "drawdown_126d": -0.42614,
+        "realized_vol_63d": 0.770116
       },
       "sector": "technology",
       "source_policy": "Prefer issuer filings, earnings transcripts, capex plans, and supply-chain primary evidence.",
@@ -90,203 +90,36 @@
       "theme_name": "HBM and memory cycle",
       "top_symbols": [
         {
-          "momentum_score": 3.199323,
-          "return_12_1m": 7.082499,
-          "return_3m": 0.091536,
-          "return_6_1m": 1.386977,
+          "momentum_score": 1.376732,
+          "return_12_1m": 3.47227,
+          "return_3m": -0.306378,
+          "return_6_1m": 0.897033,
           "symbol": "MU"
         },
         {
-          "momentum_score": 0.502944,
-          "return_12_1m": 1.07462,
-          "return_3m": 0.01337,
-          "return_6_1m": 0.469776,
+          "momentum_score": 0.098474,
+          "return_12_1m": 0.721972,
+          "return_3m": -0.208696,
+          "return_6_1m": 0.161202,
           "symbol": "SOXX"
         }
       ]
     },
     {
-      "breadth_3m": 0.6,
+      "breadth_3m": 0.0,
       "component_count": 5,
       "horizon": "1-3 years",
-      "momentum_score": 0.661287,
+      "momentum_score": 0.273867,
       "priced_symbol_count": 5,
       "rank": 2,
       "returns": {
-        "12_1m": 1.337942,
-        "3m": 0.027798,
-        "6_1m": 0.607313
+        "12_1m": 0.451308,
+        "3m": -0.056768,
+        "6_1m": 0.617873
       },
       "risk": {
-        "drawdown_126d": -0.104214,
-        "realized_vol_63d": 0.515636
-      },
-      "sector": "technology",
-      "source_policy": "Require SEC filings, government policy documents, grants, export-control notices, or issuer materials.",
-      "theme_id": "foundry_semicap",
-      "theme_name": "Foundry and semiconductor policy",
-      "top_symbols": [
-        {
-          "momentum_score": 1.275543,
-          "return_12_1m": 2.719538,
-          "return_3m": -0.023486,
-          "return_6_1m": 0.975647,
-          "symbol": "INTC"
-        },
-        {
-          "momentum_score": 1.106756,
-          "return_12_1m": 1.815796,
-          "return_3m": 0.148284,
-          "return_6_1m": 1.261889,
-          "symbol": "AMD"
-        },
-        {
-          "momentum_score": 0.502944,
-          "return_12_1m": 1.07462,
-          "return_3m": 0.01337,
-          "return_6_1m": 0.469776,
-          "symbol": "SOXX"
-        },
-        {
-          "momentum_score": 0.354323,
-          "return_12_1m": 0.839376,
-          "return_3m": 0.049267,
-          "return_6_1m": 0.168438,
-          "symbol": "TSM"
-        },
-        {
-          "momentum_score": 0.016868,
-          "return_12_1m": 0.240379,
-          "return_3m": -0.048444,
-          "return_6_1m": 0.160813,
-          "symbol": "AVGO"
-        }
-      ]
-    },
-    {
-      "breadth_3m": 0.5,
-      "component_count": 4,
-      "horizon": "6-24 months",
-      "momentum_score": 0.474441,
-      "priced_symbol_count": 4,
-      "rank": 3,
-      "returns": {
-        "12_1m": 0.938709,
-        "3m": 0.190108,
-        "6_1m": 0.620103
-      },
-      "risk": {
-        "drawdown_126d": -0.23178,
-        "realized_vol_63d": 0.71774
-      },
-      "sector": "technology",
-      "source_policy": "Require issuer releases, filings, customer demand evidence, or confirmed procurement data.",
-      "theme_id": "ai_server_infrastructure",
-      "theme_name": "AI server and data-center hardware",
-      "top_symbols": [
-        {
-          "momentum_score": 2.036383,
-          "return_12_1m": 3.120967,
-          "return_3m": 0.36826,
-          "return_6_1m": 2.361923,
-          "symbol": "DELL"
-        },
-        {
-          "momentum_score": 0.204544,
-          "return_12_1m": 1.072274,
-          "return_3m": -0.207957,
-          "return_6_1m": 0.022025,
-          "symbol": "VRT"
-        },
-        {
-          "momentum_score": -0.001788,
-          "return_12_1m": -0.092692,
-          "return_3m": 0.606841,
-          "return_6_1m": 0.133231,
-          "symbol": "SMCI"
-        },
-        {
-          "momentum_score": -0.341376,
-          "return_12_1m": -0.345711,
-          "return_3m": -0.006712,
-          "return_6_1m": -0.036767,
-          "symbol": "ORCL"
-        }
-      ]
-    },
-    {
-      "breadth_3m": 0.666667,
-      "component_count": 21,
-      "horizon": "1-3 years",
-      "momentum_score": 0.446854,
-      "priced_symbol_count": 21,
-      "rank": 4,
-      "returns": {
-        "12_1m": 0.915995,
-        "3m": 0.084281,
-        "6_1m": 0.415562
-      },
-      "risk": {
-        "drawdown_126d": -0.112331,
-        "realized_vol_63d": 0.497634
-      },
-      "sector": "technology",
-      "source_policy": "Require issuer filings, IR releases, hyperscaler capex evidence, or durable industry data before recommendation escalation.",
-      "theme_id": "ai_compute",
-      "theme_name": "AI compute platforms",
-      "top_symbols": [
-        {
-          "momentum_score": 3.199323,
-          "return_12_1m": 7.082499,
-          "return_3m": 0.091536,
-          "return_6_1m": 1.386977,
-          "symbol": "MU"
-        },
-        {
-          "momentum_score": 2.036383,
-          "return_12_1m": 3.120967,
-          "return_3m": 0.36826,
-          "return_6_1m": 2.361923,
-          "symbol": "DELL"
-        },
-        {
-          "momentum_score": 1.275543,
-          "return_12_1m": 2.719538,
-          "return_3m": -0.023486,
-          "return_6_1m": 0.975647,
-          "symbol": "INTC"
-        },
-        {
-          "momentum_score": 1.106756,
-          "return_12_1m": 1.815796,
-          "return_3m": 0.148284,
-          "return_6_1m": 1.261889,
-          "symbol": "AMD"
-        },
-        {
-          "momentum_score": 0.502944,
-          "return_12_1m": 1.07462,
-          "return_3m": 0.01337,
-          "return_6_1m": 0.469776,
-          "symbol": "SOXX"
-        }
-      ]
-    },
-    {
-      "breadth_3m": 1.0,
-      "component_count": 5,
-      "horizon": "1-3 years",
-      "momentum_score": 0.415804,
-      "priced_symbol_count": 5,
-      "rank": 5,
-      "returns": {
-        "12_1m": 0.472868,
-        "3m": 0.190159,
-        "6_1m": 0.555747
-      },
-      "risk": {
-        "drawdown_126d": 0.0,
-        "realized_vol_63d": 0.435963
+        "drawdown_126d": -0.161893,
+        "realized_vol_63d": 0.454981
       },
       "sector": "technology",
       "source_policy": "Require issuer filings, contract disclosures, government cybersecurity policy, or primary procurement evidence.",
@@ -294,57 +127,57 @@
       "theme_name": "Enterprise cybersecurity",
       "top_symbols": [
         {
-          "momentum_score": 0.715175,
-          "return_12_1m": 0.967787,
-          "return_3m": 0.354399,
-          "return_6_1m": 0.995879,
+          "momentum_score": 0.725787,
+          "return_12_1m": 1.013668,
+          "return_3m": -0.005494,
+          "return_6_1m": 1.357841,
           "symbol": "CRWD"
         },
         {
-          "momentum_score": 0.605564,
-          "return_12_1m": 0.724123,
-          "return_3m": 0.127849,
-          "return_6_1m": 1.071645,
+          "momentum_score": 0.595918,
+          "return_12_1m": 0.790776,
+          "return_3m": -0.012998,
+          "return_6_1m": 1.17302,
           "symbol": "PANW"
         },
         {
-          "momentum_score": 0.262303,
-          "return_12_1m": 0.420812,
-          "return_3m": 0.089738,
-          "return_6_1m": 0.316129,
+          "momentum_score": 0.04042,
+          "return_12_1m": 0.284145,
+          "return_3m": -0.136535,
+          "return_6_1m": 0.203261,
           "symbol": "XLK"
         },
         {
-          "momentum_score": 0.142356,
-          "return_12_1m": 0.259955,
-          "return_3m": 0.038102,
-          "return_6_1m": 0.164003,
-          "symbol": "QQQ"
+          "momentum_score": 0.012959,
+          "return_12_1m": 0.00726,
+          "return_3m": -0.038416,
+          "return_6_1m": 0.256095,
+          "symbol": "MSFT"
         },
         {
-          "momentum_score": 0.10362,
-          "return_12_1m": -0.008339,
-          "return_3m": 0.340705,
-          "return_6_1m": 0.231079,
-          "symbol": "MSFT"
+          "momentum_score": -0.00575,
+          "return_12_1m": 0.160692,
+          "return_3m": -0.090395,
+          "return_6_1m": 0.099149,
+          "symbol": "QQQ"
         }
       ]
     },
     {
-      "breadth_3m": 1.0,
+      "breadth_3m": 0.666667,
       "component_count": 3,
       "horizon": "6-24 months",
-      "momentum_score": 0.284531,
+      "momentum_score": 0.25632,
       "priced_symbol_count": 3,
-      "rank": 6,
+      "rank": 3,
       "returns": {
-        "12_1m": 0.43871,
-        "3m": 0.213186,
-        "6_1m": 0.147883
+        "12_1m": 0.58154,
+        "3m": 0.02651,
+        "6_1m": 0.193726
       },
       "risk": {
-        "drawdown_126d": -0.041249,
-        "realized_vol_63d": 0.237973
+        "drawdown_126d": -0.116294,
+        "realized_vol_63d": 0.255473
       },
       "sector": "energy",
       "source_policy": "Require EIA/DOE/Treasury materials, issuer filings, official sanctions, or durable commodity context.",
@@ -352,426 +185,25 @@
       "theme_name": "Energy security and hydrocarbons",
       "top_symbols": [
         {
-          "momentum_score": 0.258931,
-          "return_12_1m": 0.483175,
-          "return_3m": 0.189411,
-          "return_6_1m": 0.174549,
-          "symbol": "XLE"
-        },
-        {
-          "momentum_score": 0.233587,
-          "return_12_1m": 0.472731,
-          "return_3m": 0.20985,
-          "return_6_1m": 0.110227,
+          "momentum_score": 0.24529,
+          "return_12_1m": 0.615452,
+          "return_3m": 0.028594,
+          "return_6_1m": 0.192488,
           "symbol": "XOM"
         },
         {
-          "momentum_score": 0.211075,
-          "return_12_1m": 0.360225,
-          "return_3m": 0.240296,
-          "return_6_1m": 0.158872,
+          "momentum_score": 0.244291,
+          "return_12_1m": 0.534206,
+          "return_3m": 0.061202,
+          "return_6_1m": 0.213806,
           "symbol": "CVX"
-        }
-      ]
-    },
-    {
-      "breadth_3m": 0.5,
-      "component_count": 2,
-      "horizon": "6-24 months",
-      "momentum_score": 0.146097,
-      "priced_symbol_count": 2,
-      "rank": 7,
-      "returns": {
-        "12_1m": 0.304063,
-        "3m": -0.037402,
-        "6_1m": 0.249026
-      },
-      "risk": {
-        "drawdown_126d": -0.096455,
-        "realized_vol_63d": 0.194823
-      },
-      "sector": "healthcare",
-      "source_policy": "Require CMS/HHS documents, SEC filings, issuer releases, or official policy evidence.",
-      "theme_id": "healthcare_policy",
-      "theme_name": "Healthcare policy and managed care",
-      "top_symbols": [
-        {
-          "momentum_score": 0.172571,
-          "return_12_1m": 0.328898,
-          "return_3m": -0.104787,
-          "return_6_1m": 0.387407,
-          "symbol": "UNH"
         },
         {
-          "momentum_score": 0.119623,
-          "return_12_1m": 0.279229,
-          "return_3m": 0.029983,
-          "return_6_1m": 0.110646,
-          "symbol": "XLV"
-        }
-      ]
-    },
-    {
-      "breadth_3m": 0.666667,
-      "component_count": 9,
-      "horizon": "6-24 months",
-      "momentum_score": 0.051296,
-      "priced_symbol_count": 9,
-      "rank": 8,
-      "returns": {
-        "12_1m": 0.184836,
-        "3m": 0.023384,
-        "6_1m": 0.125725
-      },
-      "risk": {
-        "drawdown_126d": -0.106221,
-        "realized_vol_63d": 0.417335
-      },
-      "sector": "communication_services",
-      "source_policy": "Require issuer filings, platform policy evidence, app-store disclosures, or durable ad-market data.",
-      "theme_id": "consumer_platforms",
-      "theme_name": "Consumer platforms and ads",
-      "top_symbols": [
-        {
-          "momentum_score": 0.293931,
-          "return_12_1m": 0.608909,
-          "return_3m": 0.062113,
-          "return_6_1m": 0.390282,
-          "symbol": "TQQQ"
-        },
-        {
-          "momentum_score": 0.262303,
-          "return_12_1m": 0.420812,
-          "return_3m": 0.089738,
-          "return_6_1m": 0.316129,
-          "symbol": "XLK"
-        },
-        {
-          "momentum_score": 0.223497,
-          "return_12_1m": 0.419817,
-          "return_3m": 0.068182,
-          "return_6_1m": 0.240058,
-          "symbol": "AAPL"
-        },
-        {
-          "momentum_score": 0.176517,
-          "return_12_1m": 0.59963,
-          "return_3m": -0.062051,
-          "return_6_1m": 0.113578,
-          "symbol": "GOOGL"
-        },
-        {
-          "momentum_score": 0.142356,
-          "return_12_1m": 0.259955,
-          "return_3m": 0.038102,
-          "return_6_1m": 0.164003,
-          "symbol": "QQQ"
-        }
-      ]
-    },
-    {
-      "breadth_3m": 0.0,
-      "component_count": 6,
-      "horizon": "1-3 years",
-      "momentum_score": -0.019988,
-      "priced_symbol_count": 6,
-      "rank": 9,
-      "returns": {
-        "12_1m": 0.160883,
-        "3m": -0.107124,
-        "6_1m": 0.038577
-      },
-      "risk": {
-        "drawdown_126d": -0.149803,
-        "realized_vol_63d": 0.224076
-      },
-      "sector": "industrials",
-      "source_policy": "Require issuer backlog/capex evidence, government manufacturing policy, or official project data.",
-      "theme_id": "industrial_automation",
-      "theme_name": "Industrial automation and reshoring",
-      "top_symbols": [
-        {
-          "momentum_score": 0.100278,
-          "return_12_1m": 0.270046,
-          "return_3m": -0.055687,
-          "return_6_1m": 0.127878,
-          "symbol": "IWM"
-        },
-        {
-          "momentum_score": 0.069186,
-          "return_12_1m": 0.187685,
-          "return_3m": -0.032526,
-          "return_6_1m": 0.095527,
-          "symbol": "DIA"
-        },
-        {
-          "momentum_score": 0.000552,
-          "return_12_1m": 0.262735,
-          "return_3m": -0.115615,
-          "return_6_1m": 0.129844,
-          "symbol": "F"
-        },
-        {
-          "momentum_score": -0.003588,
-          "return_12_1m": 0.162372,
-          "return_3m": -0.081662,
-          "return_6_1m": -0.012947,
-          "symbol": "XLI"
-        },
-        {
-          "momentum_score": -0.065123,
-          "return_12_1m": 0.202561,
-          "return_3m": -0.182529,
-          "return_6_1m": -0.027718,
-          "symbol": "GE"
-        }
-      ]
-    },
-    {
-      "breadth_3m": 0.444444,
-      "component_count": 9,
-      "horizon": "6-24 months",
-      "momentum_score": -0.026449,
-      "priced_symbol_count": 9,
-      "rank": 10,
-      "returns": {
-        "12_1m": 0.037764,
-        "3m": -0.018948,
-        "6_1m": 0.056116
-      },
-      "risk": {
-        "drawdown_126d": -0.073113,
-        "realized_vol_63d": 0.217497
-      },
-      "sector": "financials",
-      "source_policy": "Require regulatory filings, bank disclosures, market-structure rules, or durable volume and spread data.",
-      "theme_id": "financial_market_infrastructure",
-      "theme_name": "Financial and market infrastructure",
-      "top_symbols": [
-        {
-          "momentum_score": 0.114459,
-          "return_12_1m": 0.2083,
-          "return_3m": 0.026982,
-          "return_6_1m": 0.122745,
-          "symbol": "SPY"
-        },
-        {
-          "momentum_score": 0.100473,
-          "return_12_1m": 0.211327,
-          "return_3m": -0.015812,
-          "return_6_1m": 0.201296,
-          "symbol": "JPM"
-        },
-        {
-          "momentum_score": 0.100278,
-          "return_12_1m": 0.270046,
-          "return_3m": -0.055687,
-          "return_6_1m": 0.127878,
-          "symbol": "IWM"
-        },
-        {
-          "momentum_score": 0.069186,
-          "return_12_1m": 0.187685,
-          "return_3m": -0.032526,
-          "return_6_1m": 0.095527,
-          "symbol": "DIA"
-        },
-        {
-          "momentum_score": 0.031742,
-          "return_12_1m": 0.092644,
-          "return_3m": -0.043831,
-          "return_6_1m": 0.129309,
-          "symbol": "XLF"
-        }
-      ]
-    },
-    {
-      "breadth_3m": 0.0,
-      "component_count": 2,
-      "horizon": "1-3 years",
-      "momentum_score": -0.076884,
-      "priced_symbol_count": 2,
-      "rank": 11,
-      "returns": {
-        "12_1m": 0.173343,
-        "3m": -0.116387,
-        "6_1m": 0.004655
-      },
-      "risk": {
-        "drawdown_126d": -0.233198,
-        "realized_vol_63d": 0.403025
-      },
-      "sector": "consumer_discretionary",
-      "source_policy": "Require issuer filings, regulator safety data, tariff policy, official incentives, or durable delivery data.",
-      "theme_id": "automobility_ev",
-      "theme_name": "Automobility and EV transition",
-      "top_symbols": [
-        {
-          "momentum_score": 0.000552,
-          "return_12_1m": 0.262735,
-          "return_3m": -0.115615,
-          "return_6_1m": 0.129844,
-          "symbol": "F"
-        },
-        {
-          "momentum_score": -0.154319,
-          "return_12_1m": 0.083951,
-          "return_3m": -0.117159,
-          "return_6_1m": -0.120535,
-          "symbol": "TSLA"
-        }
-      ]
-    },
-    {
-      "breadth_3m": 0.142857,
-      "component_count": 7,
-      "horizon": "1-3 years",
-      "momentum_score": -0.122776,
-      "priced_symbol_count": 7,
-      "rank": 12,
-      "returns": {
-        "12_1m": 0.103073,
-        "3m": -0.03897,
-        "6_1m": -0.076514
-      },
-      "risk": {
-        "drawdown_126d": -0.167882,
-        "realized_vol_63d": 0.331986
-      },
-      "sector": "industrials",
-      "source_policy": "Require DoD/agency awards, issuer backlog disclosures, budget documents, or official procurement records.",
-      "theme_id": "defense_aerospace",
-      "theme_name": "Defense and aerospace",
-      "top_symbols": [
-        {
-          "momentum_score": 0.056562,
-          "return_12_1m": 0.078745,
-          "return_3m": 0.424098,
-          "return_6_1m": 0.106208,
-          "symbol": "PLTR"
-        },
-        {
-          "momentum_score": 0.004082,
-          "return_12_1m": 0.28954,
-          "return_3m": -0.079836,
-          "return_6_1m": -0.03129,
-          "symbol": "RTX"
-        },
-        {
-          "momentum_score": -0.003588,
-          "return_12_1m": 0.162372,
-          "return_3m": -0.081662,
-          "return_6_1m": -0.012947,
-          "symbol": "XLI"
-        },
-        {
-          "momentum_score": -0.065123,
-          "return_12_1m": 0.202561,
-          "return_3m": -0.182529,
-          "return_6_1m": -0.027718,
-          "symbol": "GE"
-        },
-        {
-          "momentum_score": -0.093317,
-          "return_12_1m": 0.20505,
-          "return_3m": -0.054766,
-          "return_6_1m": -0.189834,
-          "symbol": "LMT"
-        }
-      ]
-    },
-    {
-      "breadth_3m": 0.142857,
-      "component_count": 7,
-      "horizon": "1-3 years",
-      "momentum_score": -0.242502,
-      "priced_symbol_count": 7,
-      "rank": 13,
-      "returns": {
-        "12_1m": 0.011111,
-        "3m": -0.064129,
-        "6_1m": -0.110765
-      },
-      "risk": {
-        "drawdown_126d": -0.281027,
-        "realized_vol_63d": 0.574498
-      },
-      "sector": "utilities",
-      "source_policy": "Require utility filings, regulator materials, power purchase agreements, issuer releases, or official project data.",
-      "theme_id": "data_center_power",
-      "theme_name": "Data-center power and cooling",
-      "top_symbols": [
-        {
-          "momentum_score": 0.204544,
-          "return_12_1m": 1.072274,
-          "return_3m": -0.207957,
-          "return_6_1m": 0.022025,
-          "symbol": "VRT"
-        },
-        {
-          "momentum_score": -0.001788,
-          "return_12_1m": -0.092692,
-          "return_3m": 0.606841,
-          "return_6_1m": 0.133231,
-          "symbol": "SMCI"
-        },
-        {
-          "momentum_score": -0.061344,
-          "return_12_1m": 0.176713,
-          "return_3m": -0.114733,
-          "return_6_1m": -0.089221,
-          "symbol": "NEE"
-        },
-        {
-          "momentum_score": -0.097316,
-          "return_12_1m": 0.043787,
-          "return_3m": -0.114285,
-          "return_6_1m": -0.085198,
-          "symbol": "XLU"
-        },
-        {
-          "momentum_score": -0.154319,
-          "return_12_1m": 0.083951,
-          "return_3m": -0.117159,
-          "return_6_1m": -0.120535,
-          "symbol": "TSLA"
-        }
-      ]
-    },
-    {
-      "breadth_3m": 1.0,
-      "component_count": 2,
-      "horizon": "3-18 months",
-      "momentum_score": -0.29616,
-      "priced_symbol_count": 2,
-      "rank": 14,
-      "returns": {
-        "12_1m": -0.531517,
-        "3m": 0.335774,
-        "6_1m": -0.160679
-      },
-      "risk": {
-        "drawdown_126d": -0.169249,
-        "realized_vol_63d": 0.792975
-      },
-      "sector": "financials",
-      "source_policy": "Require SEC/CFTC/Treasury materials, issuer filings, exchange disclosures, or durable market data.",
-      "theme_id": "crypto_infrastructure",
-      "theme_name": "Crypto infrastructure and digital assets",
-      "top_symbols": [
-        {
-          "momentum_score": -0.334873,
-          "return_12_1m": -0.639395,
-          "return_3m": 0.587873,
-          "return_6_1m": -0.158768,
-          "symbol": "MSTR"
-        },
-        {
-          "momentum_score": -0.357446,
-          "return_12_1m": -0.423639,
-          "return_3m": 0.083674,
-          "return_6_1m": -0.16259,
-          "symbol": "COIN"
+          "momentum_score": 0.229379,
+          "return_12_1m": 0.594962,
+          "return_3m": -0.010265,
+          "return_6_1m": 0.174885,
+          "symbol": "XLE"
         }
       ]
     },
@@ -779,17 +211,548 @@
       "breadth_3m": 0.0,
       "component_count": 5,
       "horizon": "1-3 years",
-      "momentum_score": -0.369669,
+      "momentum_score": 0.113709,
       "priced_symbol_count": 5,
-      "rank": 15,
+      "rank": 4,
       "returns": {
-        "12_1m": -0.205048,
-        "3m": -0.195868,
-        "6_1m": -0.19549
+        "12_1m": 0.766754,
+        "3m": -0.191652,
+        "6_1m": 0.175515
       },
       "risk": {
-        "drawdown_126d": -0.375631,
-        "realized_vol_63d": 0.509024
+        "drawdown_126d": -0.389285,
+        "realized_vol_63d": 0.727923
+      },
+      "sector": "technology",
+      "source_policy": "Require SEC filings, government policy documents, grants, export-control notices, or issuer materials.",
+      "theme_id": "foundry_semicap",
+      "theme_name": "Foundry and semiconductor policy",
+      "top_symbols": [
+        {
+          "momentum_score": 0.499985,
+          "return_12_1m": 1.227596,
+          "return_3m": -0.088148,
+          "return_6_1m": 0.715879,
+          "symbol": "AMD"
+        },
+        {
+          "momentum_score": 0.184361,
+          "return_12_1m": 1.416034,
+          "return_3m": -0.358444,
+          "return_6_1m": 0.008232,
+          "symbol": "INTC"
+        },
+        {
+          "momentum_score": 0.098474,
+          "return_12_1m": 0.721972,
+          "return_3m": -0.208696,
+          "return_6_1m": 0.161202,
+          "symbol": "SOXX"
+        },
+        {
+          "momentum_score": 0.047894,
+          "return_12_1m": 0.489226,
+          "return_3m": -0.151447,
+          "return_6_1m": 0.121604,
+          "symbol": "TSM"
+        },
+        {
+          "momentum_score": -0.262169,
+          "return_12_1m": -0.021058,
+          "return_3m": -0.151526,
+          "return_6_1m": -0.129342,
+          "symbol": "AVGO"
+        }
+      ]
+    },
+    {
+      "breadth_3m": 0.5,
+      "component_count": 2,
+      "horizon": "6-24 months",
+      "momentum_score": 0.074005,
+      "priced_symbol_count": 2,
+      "rank": 5,
+      "returns": {
+        "12_1m": 0.19517,
+        "3m": -0.009951,
+        "6_1m": 0.189861
+      },
+      "risk": {
+        "drawdown_126d": -0.109245,
+        "realized_vol_63d": 0.271438
+      },
+      "sector": "healthcare",
+      "source_policy": "Require CMS/HHS documents, SEC filings, issuer releases, or official policy evidence.",
+      "theme_id": "healthcare_policy",
+      "theme_name": "Healthcare policy and managed care",
+      "top_symbols": [
+        {
+          "momentum_score": 0.17753,
+          "return_12_1m": 0.248365,
+          "return_3m": 0.080305,
+          "return_6_1m": 0.268576,
+          "symbol": "XLV"
+        },
+        {
+          "momentum_score": -0.02952,
+          "return_12_1m": 0.141975,
+          "return_3m": -0.100207,
+          "return_6_1m": 0.111146,
+          "symbol": "UNH"
+        }
+      ]
+    },
+    {
+      "breadth_3m": 0.190476,
+      "component_count": 21,
+      "horizon": "1-3 years",
+      "momentum_score": 0.020375,
+      "priced_symbol_count": 21,
+      "rank": 6,
+      "returns": {
+        "12_1m": 0.457818,
+        "3m": -0.142042,
+        "6_1m": 0.209057
+      },
+      "risk": {
+        "drawdown_126d": -0.306649,
+        "realized_vol_63d": 0.618644
+      },
+      "sector": "technology",
+      "source_policy": "Require issuer filings, IR releases, hyperscaler capex evidence, or durable industry data before recommendation escalation.",
+      "theme_id": "ai_compute",
+      "theme_name": "AI compute platforms",
+      "top_symbols": [
+        {
+          "momentum_score": 1.376732,
+          "return_12_1m": 3.47227,
+          "return_3m": -0.306378,
+          "return_6_1m": 0.897033,
+          "symbol": "MU"
+        },
+        {
+          "momentum_score": 0.979783,
+          "return_12_1m": 2.076621,
+          "return_3m": -0.304316,
+          "return_6_1m": 1.408301,
+          "symbol": "DELL"
+        },
+        {
+          "momentum_score": 0.499985,
+          "return_12_1m": 1.227596,
+          "return_3m": -0.088148,
+          "return_6_1m": 0.715879,
+          "symbol": "AMD"
+        },
+        {
+          "momentum_score": 0.206711,
+          "return_12_1m": 0.283807,
+          "return_3m": 0.122341,
+          "return_6_1m": 0.274914,
+          "symbol": "AAPL"
+        },
+        {
+          "momentum_score": 0.184361,
+          "return_12_1m": 1.416034,
+          "return_3m": -0.358444,
+          "return_6_1m": 0.008232,
+          "symbol": "INTC"
+        }
+      ]
+    },
+    {
+      "breadth_3m": 0.0,
+      "component_count": 4,
+      "horizon": "6-24 months",
+      "momentum_score": -0.051056,
+      "priced_symbol_count": 4,
+      "rank": 7,
+      "returns": {
+        "12_1m": 0.388071,
+        "3m": -0.31376,
+        "6_1m": 0.362819
+      },
+      "risk": {
+        "drawdown_126d": -0.513132,
+        "realized_vol_63d": 0.843657
+      },
+      "sector": "technology",
+      "source_policy": "Require issuer releases, filings, customer demand evidence, or confirmed procurement data.",
+      "theme_id": "ai_server_infrastructure",
+      "theme_name": "AI server and data-center hardware",
+      "top_symbols": [
+        {
+          "momentum_score": 0.979783,
+          "return_12_1m": 2.076621,
+          "return_3m": -0.304316,
+          "return_6_1m": 1.408301,
+          "symbol": "DELL"
+        },
+        {
+          "momentum_score": -0.295357,
+          "return_12_1m": 0.26075,
+          "return_3m": -0.304303,
+          "return_6_1m": -0.206186,
+          "symbol": "VRT"
+        },
+        {
+          "momentum_score": -0.34075,
+          "return_12_1m": -0.305604,
+          "return_3m": -0.359223,
+          "return_6_1m": 0.360562,
+          "symbol": "SMCI"
+        },
+        {
+          "momentum_score": -0.547902,
+          "return_12_1m": -0.479482,
+          "return_3m": -0.287198,
+          "return_6_1m": -0.1114,
+          "symbol": "ORCL"
+        }
+      ]
+    },
+    {
+      "breadth_3m": 0.444444,
+      "component_count": 9,
+      "horizon": "6-24 months",
+      "momentum_score": -0.073262,
+      "priced_symbol_count": 9,
+      "rank": 8,
+      "returns": {
+        "12_1m": 0.060083,
+        "3m": 2.8e-05,
+        "6_1m": 0.077418
+      },
+      "risk": {
+        "drawdown_126d": -0.182429,
+        "realized_vol_63d": 0.488239
+      },
+      "sector": "communication_services",
+      "source_policy": "Require issuer filings, platform policy evidence, app-store disclosures, or durable ad-market data.",
+      "theme_id": "consumer_platforms",
+      "theme_name": "Consumer platforms and ads",
+      "top_symbols": [
+        {
+          "momentum_score": 0.206711,
+          "return_12_1m": 0.283807,
+          "return_3m": 0.122341,
+          "return_6_1m": 0.274914,
+          "symbol": "AAPL"
+        },
+        {
+          "momentum_score": 0.04042,
+          "return_12_1m": 0.284145,
+          "return_3m": -0.136535,
+          "return_6_1m": 0.203261,
+          "symbol": "XLK"
+        },
+        {
+          "momentum_score": -0.00575,
+          "return_12_1m": 0.160692,
+          "return_3m": -0.090395,
+          "return_6_1m": 0.099149,
+          "symbol": "QQQ"
+        },
+        {
+          "momentum_score": -0.0535,
+          "return_12_1m": 0.121734,
+          "return_3m": -0.046203,
+          "return_6_1m": -0.032086,
+          "symbol": "AMZN"
+        },
+        {
+          "momentum_score": -0.071611,
+          "return_12_1m": -0.004794,
+          "return_3m": 0.097787,
+          "return_6_1m": 0.183624,
+          "symbol": "QCOM"
+        }
+      ]
+    },
+    {
+      "breadth_3m": 0.285714,
+      "component_count": 7,
+      "horizon": "1-3 years",
+      "momentum_score": -0.07382,
+      "priced_symbol_count": 7,
+      "rank": 9,
+      "returns": {
+        "12_1m": 0.032821,
+        "3m": -0.048356,
+        "6_1m": 0.085866
+      },
+      "risk": {
+        "drawdown_126d": -0.136673,
+        "realized_vol_63d": 0.328769
+      },
+      "sector": "industrials",
+      "source_policy": "Require DoD/agency awards, issuer backlog disclosures, budget documents, or official procurement records.",
+      "theme_id": "defense_aerospace",
+      "theme_name": "Defense and aerospace",
+      "top_symbols": [
+        {
+          "momentum_score": 0.173672,
+          "return_12_1m": 0.32678,
+          "return_3m": 0.081187,
+          "return_6_1m": 0.251041,
+          "symbol": "LMT"
+        },
+        {
+          "momentum_score": 0.018633,
+          "return_12_1m": 0.040332,
+          "return_3m": -0.075796,
+          "return_6_1m": 0.426469,
+          "symbol": "PLTR"
+        },
+        {
+          "momentum_score": 0.013361,
+          "return_12_1m": 0.108831,
+          "return_3m": -0.05894,
+          "return_6_1m": 0.141901,
+          "symbol": "RTX"
+        },
+        {
+          "momentum_score": -0.038218,
+          "return_12_1m": 0.093883,
+          "return_3m": -0.06286,
+          "return_6_1m": -0.003363,
+          "symbol": "XLI"
+        },
+        {
+          "momentum_score": -0.07509,
+          "return_12_1m": -0.057334,
+          "return_3m": 0.033824,
+          "return_6_1m": -0.02565,
+          "symbol": "NOC"
+        }
+      ]
+    },
+    {
+      "breadth_3m": 0.0,
+      "component_count": 6,
+      "horizon": "1-3 years",
+      "momentum_score": -0.105695,
+      "priced_symbol_count": 6,
+      "rank": 10,
+      "returns": {
+        "12_1m": 0.001586,
+        "3m": -0.089895,
+        "6_1m": -0.012205
+      },
+      "risk": {
+        "drawdown_126d": -0.160834,
+        "realized_vol_63d": 0.262505
+      },
+      "sector": "industrials",
+      "source_policy": "Require issuer backlog/capex evidence, government manufacturing policy, or official project data.",
+      "theme_id": "industrial_automation",
+      "theme_name": "Industrial automation and reshoring",
+      "top_symbols": [
+        {
+          "momentum_score": 0.023416,
+          "return_12_1m": 0.119929,
+          "return_3m": -0.047867,
+          "return_6_1m": 0.081135,
+          "symbol": "DIA"
+        },
+        {
+          "momentum_score": -0.00648,
+          "return_12_1m": 0.135229,
+          "return_3m": -0.071834,
+          "return_6_1m": 0.039016,
+          "symbol": "IWM"
+        },
+        {
+          "momentum_score": -0.038218,
+          "return_12_1m": 0.093883,
+          "return_3m": -0.06286,
+          "return_6_1m": -0.003363,
+          "symbol": "XLI"
+        },
+        {
+          "momentum_score": -0.089181,
+          "return_12_1m": -0.032254,
+          "return_3m": -0.052973,
+          "return_6_1m": 0.064865,
+          "symbol": "GE"
+        },
+        {
+          "momentum_score": -0.15379,
+          "return_12_1m": -0.056776,
+          "return_3m": -0.1009,
+          "return_6_1m": -0.000679,
+          "symbol": "F"
+        }
+      ]
+    },
+    {
+      "breadth_3m": 0.5,
+      "component_count": 2,
+      "horizon": "1-3 years",
+      "momentum_score": -0.112845,
+      "priced_symbol_count": 2,
+      "rank": 11,
+      "returns": {
+        "12_1m": -0.081657,
+        "3m": 0.023027,
+        "6_1m": 0.041801
+      },
+      "risk": {
+        "drawdown_126d": -0.150469,
+        "realized_vol_63d": 0.419682
+      },
+      "sector": "consumer_discretionary",
+      "source_policy": "Require issuer filings, regulator safety data, tariff policy, official incentives, or durable delivery data.",
+      "theme_id": "automobility_ev",
+      "theme_name": "Automobility and EV transition",
+      "top_symbols": [
+        {
+          "momentum_score": -0.071901,
+          "return_12_1m": -0.106538,
+          "return_3m": 0.146953,
+          "return_6_1m": 0.084281,
+          "symbol": "TSLA"
+        },
+        {
+          "momentum_score": -0.15379,
+          "return_12_1m": -0.056776,
+          "return_3m": -0.1009,
+          "return_6_1m": -0.000679,
+          "symbol": "F"
+        }
+      ]
+    },
+    {
+      "breadth_3m": 0.222222,
+      "component_count": 9,
+      "horizon": "6-24 months",
+      "momentum_score": -0.118965,
+      "priced_symbol_count": 9,
+      "rank": 12,
+      "returns": {
+        "12_1m": -0.03351,
+        "3m": -0.101878,
+        "6_1m": 0.049119
+      },
+      "risk": {
+        "drawdown_126d": -0.126925,
+        "realized_vol_63d": 0.251824
+      },
+      "sector": "financials",
+      "source_policy": "Require regulatory filings, bank disclosures, market-structure rules, or durable volume and spread data.",
+      "theme_id": "financial_market_infrastructure",
+      "theme_name": "Financial and market infrastructure",
+      "top_symbols": [
+        {
+          "momentum_score": 0.028634,
+          "return_12_1m": 0.139225,
+          "return_3m": -0.05098,
+          "return_6_1m": 0.090843,
+          "symbol": "SPY"
+        },
+        {
+          "momentum_score": 0.024813,
+          "return_12_1m": 0.040568,
+          "return_3m": 0.009826,
+          "return_6_1m": 0.019312,
+          "symbol": "BOXX"
+        },
+        {
+          "momentum_score": 0.023416,
+          "return_12_1m": 0.119929,
+          "return_3m": -0.047867,
+          "return_6_1m": 0.081135,
+          "symbol": "DIA"
+        },
+        {
+          "momentum_score": 0.023205,
+          "return_12_1m": 0.036864,
+          "return_3m": 0.009562,
+          "return_6_1m": 0.018226,
+          "symbol": "BIL"
+        },
+        {
+          "momentum_score": 0.020214,
+          "return_12_1m": 0.0691,
+          "return_3m": -0.012697,
+          "return_6_1m": 0.088713,
+          "symbol": "XLF"
+        }
+      ]
+    },
+    {
+      "breadth_3m": 0.428571,
+      "component_count": 7,
+      "horizon": "1-3 years",
+      "momentum_score": -0.409857,
+      "priced_symbol_count": 7,
+      "rank": 13,
+      "returns": {
+        "12_1m": -0.269283,
+        "3m": -0.220856,
+        "6_1m": -0.146705
+      },
+      "risk": {
+        "drawdown_126d": -0.377307,
+        "realized_vol_63d": 0.627425
+      },
+      "sector": "utilities",
+      "source_policy": "Require utility filings, regulator materials, power purchase agreements, issuer releases, or official project data.",
+      "theme_id": "data_center_power",
+      "theme_name": "Data-center power and cooling",
+      "top_symbols": [
+        {
+          "momentum_score": -0.065803,
+          "return_12_1m": -0.046227,
+          "return_3m": 0.030928,
+          "return_6_1m": -0.057011,
+          "symbol": "XLU"
+        },
+        {
+          "momentum_score": -0.071901,
+          "return_12_1m": -0.106538,
+          "return_3m": 0.146953,
+          "return_6_1m": 0.084281,
+          "symbol": "TSLA"
+        },
+        {
+          "momentum_score": -0.086386,
+          "return_12_1m": -0.03117,
+          "return_3m": 0.045628,
+          "return_6_1m": -0.126822,
+          "symbol": "NEE"
+        },
+        {
+          "momentum_score": -0.295357,
+          "return_12_1m": 0.26075,
+          "return_3m": -0.304303,
+          "return_6_1m": -0.206186,
+          "symbol": "VRT"
+        },
+        {
+          "momentum_score": -0.34075,
+          "return_12_1m": -0.305604,
+          "return_3m": -0.359223,
+          "return_6_1m": 0.360562,
+          "symbol": "SMCI"
+        }
+      ]
+    },
+    {
+      "breadth_3m": 0.4,
+      "component_count": 5,
+      "horizon": "1-3 years",
+      "momentum_score": -0.548426,
+      "priced_symbol_count": 5,
+      "rank": 14,
+      "returns": {
+        "12_1m": -0.410939,
+        "3m": -0.289427,
+        "6_1m": -0.292874
+      },
+      "risk": {
+        "drawdown_126d": -0.451003,
+        "realized_vol_63d": 0.576246
       },
       "sector": "utilities",
       "source_policy": "Require DOE/FERC/state regulator documents, issuer filings, or project-level evidence.",
@@ -797,39 +760,76 @@
       "theme_name": "Clean energy and grid transition",
       "top_symbols": [
         {
-          "momentum_score": -0.061344,
-          "return_12_1m": 0.176713,
-          "return_3m": -0.114733,
-          "return_6_1m": -0.089221,
-          "symbol": "NEE"
-        },
-        {
-          "momentum_score": -0.097316,
-          "return_12_1m": 0.043787,
-          "return_3m": -0.114285,
-          "return_6_1m": -0.085198,
+          "momentum_score": -0.065803,
+          "return_12_1m": -0.046227,
+          "return_3m": 0.030928,
+          "return_6_1m": -0.057011,
           "symbol": "XLU"
         },
         {
-          "momentum_score": -0.352395,
-          "return_12_1m": -0.039481,
-          "return_3m": -0.248709,
-          "return_6_1m": -0.16737,
+          "momentum_score": -0.086386,
+          "return_12_1m": -0.03117,
+          "return_3m": 0.045628,
+          "return_6_1m": -0.126822,
+          "symbol": "NEE"
+        },
+        {
+          "momentum_score": -0.581137,
+          "return_12_1m": -0.321108,
+          "return_3m": -0.417718,
+          "return_6_1m": -0.198782,
           "symbol": "ENPH"
         },
         {
-          "momentum_score": -0.663181,
-          "return_12_1m": -0.46297,
-          "return_3m": -0.308063,
-          "return_6_1m": -0.39802,
+          "momentum_score": -0.959207,
+          "return_12_1m": -0.802663,
+          "return_3m": -0.480568,
+          "return_6_1m": -0.582641,
           "symbol": "OKLO"
         },
         {
-          "momentum_score": -0.674108,
-          "return_12_1m": -0.743287,
-          "return_3m": -0.193548,
-          "return_6_1m": -0.23764,
+          "momentum_score": -0.999597,
+          "return_12_1m": -0.853526,
+          "return_3m": -0.625404,
+          "return_6_1m": -0.499117,
           "symbol": "SMR"
+        }
+      ]
+    },
+    {
+      "breadth_3m": 0.0,
+      "component_count": 2,
+      "horizon": "3-18 months",
+      "momentum_score": -0.583683,
+      "priced_symbol_count": 2,
+      "rank": 15,
+      "returns": {
+        "12_1m": -0.529938,
+        "3m": -0.379847,
+        "6_1m": -0.094588
+      },
+      "risk": {
+        "drawdown_126d": -0.491628,
+        "realized_vol_63d": 0.804885
+      },
+      "sector": "financials",
+      "source_policy": "Require SEC/CFTC/Treasury materials, issuer filings, exchange disclosures, or durable market data.",
+      "theme_id": "crypto_infrastructure",
+      "theme_name": "Crypto infrastructure and digital assets",
+      "top_symbols": [
+        {
+          "momentum_score": -0.582472,
+          "return_12_1m": -0.508981,
+          "return_3m": -0.358888,
+          "return_6_1m": -0.082369,
+          "symbol": "MSTR"
+        },
+        {
+          "momentum_score": -0.584893,
+          "return_12_1m": -0.550895,
+          "return_3m": -0.400806,
+          "return_6_1m": -0.106807,
+          "symbol": "COIN"
         }
       ]
     }
