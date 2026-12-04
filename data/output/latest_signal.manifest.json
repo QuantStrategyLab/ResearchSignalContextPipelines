@@ -1,28 +1,20 @@
 {
-  "artifact": "data/output/latest_signal.json",
-  "artifact_sha256": "39368aa3eae5da168665fde58edbe17bbef1c70fa4070b58051c928aaefc0b1a",
-  "as_of": "2026-05-31",
-  "generated_at": "2026-05-31T10:52:51Z",
-  "history_artifact": "data/output/signal_history/2026-05-31.json",
+  "artifact": {
+    "path": "data/output/latest_signal.json",
+    "sha256": "37608343bb4606c33a36e3cfe873458e3ebbd74d174db71da1dcad9b8b35222c"
+  },
+  "as_of": "2026-12-04",
+  "expires_at": "2027-01-13",
+  "generated_at": "2026-12-04T00:00:00Z",
+  "input_digest": "sha256:b017dc33e78c5692a4c94846643c8fec3f695b00d52607e35dd6c86de413711b",
+  "manifest_type": "research_signal_context",
   "mode": "shadow",
   "policy": {
-    "downstream_use": "Manifest only records provenance for a shadow research artifact; it does not authorize execution.",
     "execution_allowed": false
   },
-  "schema_version": "1",
-  "source_files": [
-    "config/theme_taxonomy.csv",
-    "config/symbol_theme_exposure.csv",
-    "data/output/theme_momentum_snapshot.json",
-    ".codex-audit/monthly_issue.md"
-  ],
-  "source_issue": "https://github.com/QuantStrategyLab/ResearchSignalContextPipelines/issues/4",
-  "source_ref": "main",
-  "validation": {
-    "commands": [
-      "python scripts/validate_latest_signal.py",
-      "python scripts/validate_latest_signal.py data/output/signal_history/2026-05-31.json"
-    ],
-    "status": "passed"
-  }
+  "producer": {
+    "commit_sha": "ef5b952d3c5d27ccfa1bf02592afaf0b347d17ce",
+    "repository": "QuantStrategyLab/ResearchSignalContextPipelines"
+  },
+  "schema_version": 2
 }
